@@ -404,11 +404,10 @@ def s_fim(lt):
     if t >= T["cartao"]:
         op = ease((t - T["cartao"]) / 0.6)
         out += (f'<g opacity="{op:.2f}"><rect width="{W}" height="{H}" fill="#1E1B2E" opacity="0.97"/>'
-                f'<text x="960" y="360" font-family="{FONT}" font-weight="bold" font-size="96" fill="#FFF6EA" text-anchor="middle">Ajuda o Mochi</text>'
-                f'<text x="960" y="470" font-family="{FONT}" font-weight="bold" font-size="80" fill="#F6C343" text-anchor="middle">a chegar ao Japão</text>'
-                f'<rect x="560" y="550" width="800" height="112" rx="56" fill="#D8343A"/>'
-                f'<text x="960" y="628" font-family="{FONT}" font-weight="bold" font-size="58" fill="#FFFFFF" text-anchor="middle">{VAQUINHA}</text>'
-                f'<text x="960" y="760" font-family="{FONT}" font-size="50" fill="#FFF6EA" text-anchor="middle">Link na descrição</text></g>')
+                f'<text x="960" y="380" font-family="{FONT}" font-weight="bold" font-size="96" fill="#FFF6EA" text-anchor="middle">Obrigado por ver</text>'
+                f'<rect x="560" y="480" width="800" height="112" rx="56" fill="#D8343A"/>'
+                f'<text x="960" y="558" font-family="{FONT}" font-weight="bold" font-size="58" fill="#FFFFFF" text-anchor="middle">Segue o Mochi</text>'
+                f'<text x="960" y="720" font-family="{FONT}" font-size="50" fill="#FFF6EA" text-anchor="middle">Há vídeos novos toda a semana</text></g>')
         out += M(t, 1650, 1040, 1.1, "happy", op=op, mouth=meow(t))
     return out
 
