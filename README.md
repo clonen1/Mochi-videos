@@ -1,6 +1,6 @@
 # Mochi videos
 
-Videos e imagens do Mochi, rumo ao Japao.
+Vídeos e imagens do Mochi (gato animado). Contexto, plano e regras em `PLANO.md`; personagens em `codigo/elenco.md`.
 
 ## Música (a partir de 02/11)
 
