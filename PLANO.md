@@ -1,7 +1,7 @@
 # Mochi: plano, contexto e regras
 
 Ficheiro de referência para qualquer sessão (ou tarefa agendada) que trabalhe no canal. Lê isto primeiro.
-Última atualização: 27/11/2026.
+Última atualização: 28/11/2026.
 
 ## 1. Direção atual (desde 27/11/2026)
 - O Mochi JÁ NÃO É PARA VAQUINHA. Nada de vaquinha, gofund.me, Japão, viagem ou país nenhum em vídeos, cartões, descrições ou comentários.
@@ -66,12 +66,18 @@ Ficheiro de referência para qualquer sessão (ou tarefa agendada) que trabalhe 
 - Cerca de 1 em cada 4 ou 5 vídeos. Shorts: só "link na bio". Longos: cartão extra "Link na descrição" e linha na descrição.
 - Já feitos: Short "cartaz" (16/11), longo "O Mochi desapareceu" (18/11). Próxima menção só daqui a 4 ou 5 vídeos.
 
-## 10. Estado (27/11/2026)
-- Agendado: Short "pássaros" (sex 27/11 19:01), longo "jardineiro" (sáb 28/11 19:00, já sem vaquinha, cartão final novo).
-- Sáb 28/11 10:23: a tarefa semanal cria a semana seguinte já com a nova direção.
-- Vídeos antigos publicados com vaquinha na descrição ficam como estão, a não ser que o dono peça para os editar.
+## 10. Estado (28/11/2026)
+Agendado na Metricool (horas de Lisboa):
+- sáb 28/11 19:00: longo "jardineiro".
+- seg 30/11 19:01: Short "aspirador".
+- qua 02/12 19:00: longo "chuva". 19:01: Short "pombo".
+- sex 04/12 19:01: Short "neve".
+- sáb 05/12 19:00: longo "mudança de casa" (com menção ao PetPapers).
+
+Falta: a semana de 07/12 a 13/12 (a criar no sábado 05/12). Próxima menção ao PetPapers só daqui a 4 ou 5 vídeos depois de "mudança" (não antes da semana de 14/12, ou no fim da de 07/12).
+Cenários usados (não repetir nos próximos 6 vídeos): jardim, lavandaria, sótão com chuva, telhado ao pôr do sol, porta com neve, casa em mudanças.
+Notas de 28/11: vidIQ sem créditos. Não foi possível abrir o site do PetPapers para confirmar os campos da ficha de cuidados mostrados no vídeo "mudança" (ilustrativos). Nos longos, limitar o débito (ver video_chuva.py) para ficar abaixo dos 100 MB do GitHub. Sticker dos Shorts: `codigo/mochi_segue.py`.
 
 ## 11. Por fazer
 - Dono: mudar o nome do canal e do Instagram quando quiser.
 - Opcional: ligar vídeos relacionados nos Shorts (manual no YouTube Studio), upload no Bilibili com `mochi_trabalhos_zh.mp4`.
-- Criar o helper `codigo/mochi_segue.py` (sticker "Segue o Mochi") no primeiro Short novo.
