@@ -16,11 +16,11 @@ Ficheiro de referência para qualquer sessão (ou tarefa agendada) que trabalhe 
 - Tarefa agendada semanal: "Mochi: produzir e agendar a semana" (trig_01XRoUjWBawGGUgdsT1msQci), sábado 10:23 Europe/Lisbon. Tarefa diária de verificação: trig_01XULtJsg5YNqnBKwuANdgat (11:07).
 - Ligações disponíveis nas tarefas: Docs, Metricool, Claude_Code_Remote, vidIQ, Drive. Plugins não.
 
-## 3. Agenda semanal (fixa, nunca pode ficar por agendar)
-- 3 Shorts: segunda, quarta e sexta às 19:01 (Instagram REEL + YouTube short, no mesmo post).
-- 2 vídeos longos: quarta e sábado às 19:00 (só YouTube).
-- Na quarta saem o longo às 19:00 e o Short às 19:01.
-- Se após 4 ou 5 longos não tiverem desempenho, considerar 1 longo por semana.
+## 3. Agenda semanal (fixa desde 09/12, nunca pode ficar por agendar)
+- 5 Shorts: segunda a sexta (Instagram + YouTube short, no mesmo post). Segunda, quarta e sexta às 21:01 (teste de horário: 18:01 no Brasil). Terça e quinta às 19:01.
+- Terça e quinta: Instagram como Reel de teste (TRIAL_REEL), para chegar a quem não segue.
+- 1 vídeo longo: sábado às 19:00 (só YouTube). Os longos quase não são vistos, por isso só 1 por semana.
+- Cada Short leva firstCommentText com uma pergunta curta e um cartão ou momento que convide a comentar/partilhar.
 
 ## 4. Direção criativa
 - Elenco e mundo: personagens que voltam (pombo rival, aspirador-robô, planta que "ouve" o Mochi). Registo em `codigo/elenco.md`.
@@ -30,6 +30,15 @@ Ficheiro de referência para qualquer sessão (ou tarefa agendada) que trabalhe 
 - Tom: Shorts com humor; longos mais calmos e acolhedores.
 - Chamada para seguir: sticker "Segue o Mochi" nos últimos 2 s dos Shorts novos; cartão final "Segue o Mochi" nos longos. Sem links nos vídeos.
 - Nunca "Dia X" nem séries em diário que precisem de contexto.
+
+## 4b. Lições dos dados (09/12/2026, 30 dias)
+- 98% das views vêm de Shorts no feed; cada Short fica entre 1 000 e 1 900 views e não rompe. 35 subscritores, conversão cerca de 0,15%. Inscritos fazem só 1,8% das views.
+- Público: mulheres 25 a 44 anos (cerca de 75%), 13 a 17 anos cerca de 18%, sobretudo Brasil (56% das views; Portugal 8%), 74% em telemóvel. Usar português neutro nos cartões e títulos.
+- Melhor Short: aspirador (1,9 mil, retenção 120% no fim). Mais conversão em subscritores: situações "eu gato" (porta, caixa, finjo que não ouço). Piores: temas repetidos, promoção (cartaz), Japão/vaquinha, "Dia X".
+- Longos: 248 views no mês, 0 subscritores. Quase sem comentários e partilhas nos Shorts.
+- Instagram: 3 seguidores, alcance cerca de 120 por Reel; a retenção melhorou desde 30/11 (49% a 66% passam dos 3 s).
+- Monetização longe (35 de 1 000 subscritores, 1,5 de 4 000 horas).
+- Sem CTR nem "stayed to watch" por falta da extensão vidIQ ligada.
 
 ## 5. Regras de desempenho dos Shorts
 1. Humor universal que qualquer pessoa perceba sozinha.
@@ -66,17 +75,10 @@ Ficheiro de referência para qualquer sessão (ou tarefa agendada) que trabalhe 
 - Cerca de 1 em cada 4 ou 5 vídeos. Shorts: só "link na bio". Longos: cartão extra "Link na descrição" e linha na descrição.
 - Já feitos: Short "cartaz" (16/11), longo "O Mochi desapareceu" (18/11). Próxima menção só daqui a 4 ou 5 vídeos.
 
-## 10. Estado (05/12/2026)
-Agendado na Metricool (horas de Lisboa):
-- sáb 05/12 19:00: longo "mudança de casa" (com menção ao PetPapers).
-- seg 07/12 19:01: Short "biblioteca".
-- qua 09/12 19:00: longo "brinquedos". 19:01: Short "torradeira".
-- sex 11/12 19:01: Short "banho".
-- sáb 12/12 19:00: longo "praia" (mensagem "Hoje já fizeste o suficiente").
-
-Falta: a semana de 14/12 a 20/12 (a criar no sábado 12/12). Pode levar uma menção ao PetPapers (última: "mudança", 05/12; desde então 5 vídeos sem menção).
-Cenários dos últimos 6 vídeos (não repetir): casa em mudanças, biblioteca, loja de brinquedos à noite, cozinha de azulejos azuis de manhã, casa de banho rosa e menta, praia fora de época.
-Notas de 05/12: vidIQ sem créditos (não foi possível ver os vídeos publicados). Nos longos, limitar o débito (ver video_chuva.py). Sticker dos Shorts: `codigo/mochi_segue.py`.
+## 10. Estado (09/12/2026)
+- Agendado: longo "brinquedos" (qua 09/12 19:00), Short "torradeira" (qua 09/12 19:01, Reel de teste), Short "banho" (sex 11/12 19:01, Reel de teste), longo "praia" (sáb 12/12 19:00).
+- Sáb 12/12 10:23: a tarefa semanal cria a semana de 14/12 já com a agenda nova (5 Shorts + 1 longo).
+- Perfil e banner novos feitos (imagens/); falta o dono trocá-los no YouTube e no Instagram e atualizar a descrição do canal.
 
 ## 11. Por fazer
 - Dono: mudar o nome do canal e do Instagram quando quiser.
