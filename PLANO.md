@@ -1,7 +1,7 @@
 # Mochi: plano, contexto e regras
 
 Ficheiro de referência para qualquer sessão (ou tarefa agendada) que trabalhe no canal. Lê isto primeiro.
-Última atualização: 05/12/2026.
+Última atualização: 12/12/2026.
 
 ## 1. Direção atual (desde 27/11/2026)
 - O Mochi JÁ NÃO É PARA VAQUINHA. Nada de vaquinha, gofund.me, Japão, viagem ou país nenhum em vídeos, cartões, descrições ou comentários.
@@ -67,7 +67,7 @@ Ficheiro de referência para qualquer sessão (ou tarefa agendada) que trabalhe 
 - Nunca revelar nome, idade, nacionalidade ou cidade do dono. Sem preços nem nomes de cidades nos vídeos.
 - Só promover coisas que existam. Sem link do Terrabloco.
 - Respostas a comentários na voz do Mochi: simples, característica e personalizada.
-- Português de Portugal. Nunca travessões.
+- Português neutro e simples (público sobretudo brasileiro), usar "você/seu". Nunca travessões.
 
 ## 9. Divulgação discreta do PetPapers
 - Site grátis de ferramentas para donos de animais: https://petpapers.blocostudio-dev.workers.dev/pt/ (cartazes de animal perdido, fichas de cuidados, cartões de identificação; grátis, sem conta, 6 idiomas).
@@ -75,10 +75,18 @@ Ficheiro de referência para qualquer sessão (ou tarefa agendada) que trabalhe 
 - Cerca de 1 em cada 4 ou 5 vídeos. Shorts: só "link na bio". Longos: cartão extra "Link na descrição" e linha na descrição.
 - Já feitos: Short "cartaz" (16/11), longo "O Mochi desapareceu" (18/11). Próxima menção só daqui a 4 ou 5 vídeos.
 
-## 10. Estado (09/12/2026)
-- Agendado: longo "brinquedos" (qua 09/12 19:00), Short "torradeira" (qua 09/12 19:01, Reel de teste), Short "banho" (sex 11/12 19:01, Reel de teste), longo "praia" (sáb 12/12 19:00).
-- Sáb 12/12 10:23: a tarefa semanal cria a semana de 14/12 já com a agenda nova (5 Shorts + 1 longo).
+## 10. Estado (12/12/2026)
+Agendado (hora de Lisboa):
+- sáb 12/12 19:00 longo "praia".
+- seg 14/12 21:01 Short "árvore" (REEL).
+- ter 15/12 19:01 Short "portatil" (Reel de teste).
+- qua 16/12 21:01 Short "roupa" (REEL).
+- qui 17/12 19:01 Short "laser" (Reel de teste).
+- sex 18/12 21:01 Short "espelho" (REEL).
+- sáb 19/12 19:00 longo "estrela" (miniatura imagens/mini_estrela.jpg; linha do PetPapers na descrição).
+- Sáb 19/12 10:23: a tarefa semanal cria a semana de 21/12. Próxima menção ao PetPapers só depois de mais 5 vídeos.
 - Perfil e banner novos feitos (imagens/); falta o dono trocá-los no YouTube e no Instagram e atualizar a descrição do canal.
+- Nota técnica: `scarf=False` em `mochi_longo.M` não tira o cachecol no desenho atual (video_estrela.py contorna sem editar o ficheiro partilhado).
 
 ## 11. Por fazer
 - Dono: mudar o nome do canal e do Instagram quando quiser.
